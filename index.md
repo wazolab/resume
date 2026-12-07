@@ -5,7 +5,16 @@
 [![Github](assets/github.svg)](https://github.com/wazolab)</span>
 
 ## Expériences
-### Teritorio | <location>Bordeaux, France (Full-Remote)</location> <time>Jan 2024 - Présent</time>
+### Auto-Entrepreneur | <location>France</location> <time>Jan 2017 - En poste</time>
+**Fullstack Developer & Consultant**
+- Développement web sur mesure pour associations, collectivités, TPE/PME et freelances
+- Infra & hébergement auto-hébergé, souverain et EU-only
+- Conseil orienté open-source, sobriété numérique et low-tech
+- Formation et sensibilisation IT : open data, open source, souveraineté numérique, communs numériques
+
+_Technos:_ Nuxt 4 / TypeScript / Node / Python / Docker / Ansible
+
+### Teritorio | <location>Bordeaux, France (Full-Remote)</location> <time>Jan 2024 - Avr 2026</time>
 **Fullstack Developer**
 - Conception d'une web app de cartographie: [Cartoguide](https://www.teritorio.fr/solution/webapplication-cartoguide/)
 - Conception d'une plateforme web de contrôle de la donnée OpenStreetMap: [Clearance](https://www.teritorio.fr/solution/clearance/)
@@ -48,14 +57,6 @@ _Technos:_ Nuxt 2 / Storybook / Forestry CMS / Google Analytics
 
 _Technos:_ API Platform / Symfony / Nuxt 2 / Vue 2 / Twig
 
-### Auto-Entrepreneur | <location>France</location> <time>Jan 2017 - En poste</time>
-**Project Manager & Fullstack Developer**
-- Accompagner les clients dans la création de leur identité visuelle digitale
-- Proposer des solutions adaptées aux besoins (site sur mesure, hébergement, mails professionnels, nom de domaine)
-- Travailler en remote avec un UI/UX Designer
-
-_Technos:_ Wordpress / Advanced Custom Fields / PHP / Docker / HTML5 / CSS3 / SASS / OVH
-
 ## Education
 
 ### Supinfo International University | <location>Lyon, France</location> <time>2015 - 2016</time>
@@ -65,13 +66,20 @@ _Technos:_ Wordpress / Advanced Custom Fields / PHP / Docker / HTML5 / CSS3 / SA
 **Bac +2, Informatique & Science de l'Information**
 
 ## Projets personnels
-- Cloud personnel avec [RClone](https://rclone.org/), [Syncthing](https://syncthing.net/) et [Backblaze](https://www.backblaze.com/)
-- Auto-hébergement de mes données personnelles avec [Cloudron](https://www.cloudron.io/) et [Nextcloud](https://nextcloud.com/)
-- Libraire musicale auto-hébergée avec [Navidrome](https://www.navidrome.org/)
+
+**[Forgeron](https://git.wazo-lab.io/homelab/forgeron)** — Plateforme MSP full-stack auto-hébergée
+- Gestion clients/serveurs, exécution de playbooks Ansible avec logs en temps réel (SSE), credentials chiffrés AES-256-GCM
+
+_Technos :_ Nuxt 4 / Nitro / SQLite / Drizzle ORM / Docker
+
+**Homelab** — Infrastructure auto-hébergée EU-only & souveraineté numérique
+- Infrastructure as Code reproductible : provisioning multi-serveurs (Hetzner + OVH) via Ansible + OpenTofu
+- 15+ applications auto-hébergées (Nextcloud, Vaultwarden, Forgejo, Navidrome…) déployées via Cloudron
+
+_Technos :_ Ansible / OpenTofu / Docker / WireGuard / Headscale / Cloudron
 
 ## Bénévolat
-- [LowTech Lab - Grenoble](https://wiki.lowtechlab.org/wiki/Group:Low-tech_Lab_Grenoble): Conception d'un site web low-tech (_en cours_)
-- RobotCloud: Gestionnaire de tâches embarqué sur RaspberryPi
+- [LowTech Lab - Grenoble](https://www.lowtechlabgrenoble.org/): Conception d'un site web low-tech
 - Réparation d'objets électroniques
 
 <link rel="stylesheet" type="text/css" href="index.css">
