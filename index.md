@@ -8,69 +8,60 @@
 ### Auto-Entrepreneur | <location>France</location> <time>Jan 2017 - En poste</time>
 **Fullstack Developer & Consultant**
 - Développement web sur mesure pour associations, collectivités, TPE/PME et freelances
-- Infra & hébergement auto-hébergé, souverain et EU-only
-- Conseil orienté open-source, sobriété numérique et low-tech
-- Formation et sensibilisation IT : open data, open source, souveraineté numérique, communs numériques
+- Infra & auto-hébergement souverain EU-only
+- Conseil en transformation numérique : open-source, sobriété, low-tech
+- Formation IT : open data, souveraineté numérique, communs numériques
 
 _Technos:_ Nuxt 4 / TypeScript / Node / Python / Docker / Ansible
 
 ### Teritorio | <location>Bordeaux, France (Full-Remote)</location> <time>Jan 2024 - Avr 2026</time>
 **Fullstack Developer**
-- Conception d'une web app de cartographie: [Cartoguide](https://www.teritorio.fr/solution/webapplication-cartoguide/)
-- Conception d'une plateforme web de contrôle de la donnée OpenStreetMap: [Clearance](https://www.teritorio.fr/solution/clearance/)
+- Développement de [Cartoguide](https://www.teritorio.fr/solution/webapplication-cartoguide/) : web app cartographique (MapLibre GL, Pinia, SSR) avec filtres, clustering et intégration données OSM
+- Développement de [Clearance](https://www.teritorio.fr/solution/clearance/) : plateforme de contrôle qualité OSM, incluant un audit d'accessibilité WCAG 2.2 AA complet
+- Maintenance et publication de librairies npm open-source : plugin MapLibre cluster, composant Vue d'historique OSM
 
-_Technos:_ Nuxt 3 / Typescript / Docker / Vite / Cypress
+_Technos:_ Nuxt 3/4 / TypeScript / MapLibre GL / Pinia / Vitest / Cypress
 ### Decathlon Outdoor | <location>Grenoble, France</location> <time>Avr 2022 - Mai 2023</time>
 **Lead Frontend Developer**
-- Concervoir l'architecture v3 de [Decathlon Outdoor](https://decathlon-outdoor.com)
-    - Monorepo en Clean Architecture: UI Library + Storefront + Data Layer + Core Styles
-    - Définir les règles de bonne pratique et de consistence du code
-    - Mettre en place un environnement de Test
-- Mettre en place la CI avec Github action
-- Passer de Git Flow à Trunk Base development
-- Définir la roadmap de migration pour 2023
-- Faire monter en compétences 2 developpeurs sur Typescript & Nuxt 3 (SSR)
-- Responsable d'une alternante en IUT MMI
+- Concevoir l'architecture v3 de [Decathlon Outdoor](https://decathlon-outdoor.com) : monorepo Clean Architecture (UI Library + Storefront + Data Layer)
+- Mettre en place la CI/CD (GitHub Actions) et passer de Git Flow à Trunk-Based Development
+- Définir les standards de code et l'environnement de test
+- Encadrer 2 développeurs sur TypeScript & Nuxt 3 (SSR) et une alternante IUT MMI
 
 _Technos:_ Nuxt 3 / Typescript / Strapi CMS / Lerna / Husky / PNPM / Vite / Amplitude Analytics / Plop JS / Vitest
 
 ### Decathlon Outdoor | <location>Grenoble, France</location> <time>Jan 2021 - Mai 2022</time>
 **Frontend Developer**
-- Travailler dans une équipe Agile fonctionnant en Scrum puis Kanban.
-- Participer et animer des rituels Agiles (Stand-up / Retrospectives)
-- Améliorer les performances SEO (10k / 35K pages indéexées, 10k->800k acquisition)
-- Améliorer l'accessibilité après un audit
-- Stabiliser la codebase (Design Patterns, Refactoriser)
-- Créer des composants UI préalablement désignés sur Figma.
-- Maintenir et intégrer le Design System
-- Être support technique pour les stakeholders
-- Participer aux recrutements de développeurs
+- Améliorer les performances SEO : 10k → 35k pages indexées, 10k → 800k en acquisition
+- Améliorer l'accessibilité suite à audit (RGAA/WCAG)
+- Stabiliser la codebase : refactoring, design patterns, intégration du Design System
+- Travailler en équipe Agile (Scrum → Kanban), participer aux recrutements
 
 _Technos:_ Nuxt 2 / Storybook / Forestry CMS / Google Analytics
 
 ### Outsourcify | <location>Bangkok, Thailand</location> <time>Nov 2018 - Nov 2019</time>
 **Lead Fullstack Developer**
-- Accompagner les clients dans la préparation du cahier des charges + workshops
-- Déveloper des Web Apps (ERP, CRM, E-Commerce B2B)
-- Faire monter en compétences 2 développeurs frontend sur Nuxt 2
-- Délivrer des produits fiables sur de courtes échéances
+- Développement de Web Apps sur mesure (ERP, CRM, E-Commerce B2B)
+- Cadrage client : ateliers de définition des besoins et cahier des charges
+- Montée en compétences de 2 développeurs frontend sur Nuxt 2
 
 _Technos:_ API Platform / Symfony / Nuxt 2 / Vue 2 / Twig
 
 ## Education
 
 ### Supinfo International University | <location>Lyon, France</location> <time>2015 - 2016</time>
-**Bac +3, Informatique & Science de l'Information**
+Bac +3, Informatique & Science de l'Information
 
 ### Université Claude Bernard | <location>Lyon, France</location> <time>2013 - 2015</time>
-**Bac +2, Informatique & Science de l'Information**
+Bac +2, Informatique & Science de l'Information
 
 ## Projets personnels
 
-**[Forgeron](https://git.wazo-lab.io/homelab/forgeron)** — Plateforme MSP full-stack auto-hébergée
+**Forgeron** — Plateforme MSP full-stack
 - Gestion clients/serveurs, exécution de playbooks Ansible avec logs en temps réel (SSE), credentials chiffrés AES-256-GCM
+- Provisioning d'infrastructure cloud (Hetzner, OVH) via OpenTofu : serveurs, DNS, stockage objet
 
-_Technos :_ Nuxt 4 / Nitro / SQLite / Drizzle ORM / Docker
+_Technos :_ Nuxt 4 / Nitro / SQLite / Drizzle ORM / Docker / OpenTofu
 
 **Homelab** — Infrastructure auto-hébergée EU-only & souveraineté numérique
 - Infrastructure as Code reproductible : provisioning multi-serveurs (Hetzner + OVH) via Ansible + OpenTofu
