@@ -17,10 +17,10 @@ _Technos:_ Nuxt 4 / TypeScript / Node / Python / Docker / Ansible
 ### Teritorio | <location>Bordeaux, France (Full-Remote)</location> <time>Jan 2024 - Avr 2026</time>
 **Fullstack Developer**
 - Développement de [Cartoguide](https://www.teritorio.fr/solution/webapplication-cartoguide/) : web app cartographique (MapLibre GL, Pinia, SSR) avec filtres, clustering et intégration données OSM
-- Développement de [Clearance](https://www.teritorio.fr/solution/clearance/) : plateforme de contrôle qualité OSM, incluant un audit d'accessibilité WCAG 2.2 AA complet
-- Maintenance et publication de librairies npm open-source : plugin MapLibre cluster, composant Vue d'historique OSM
+- Développement de [Clearance](https://www.teritorio.fr/solution/clearance/) : plateforme de contrôle qualité OSM
+- Maintenance et publication de librairies npm open-source : [plugin MapLibre cluster](https://www.npmjs.com/package/@teritorio/maplibre-gl-teritorio-cluster), [composant Vue d'historique OSM](https://www.npmjs.com/package/@teritorio/openstreetmap-logical-history-component)
 
-_Technos:_ Nuxt 3/4 / TypeScript / MapLibre GL / Pinia / Vitest / Cypress
+_Technos:_ Nuxt 3/4 / TypeScript / MapLibre GL / Pinia / Docker / Vitest / Cypress
 ### Decathlon Outdoor | <location>Grenoble, France</location> <time>Avr 2022 - Mai 2023</time>
 **Lead Frontend Developer**
 - Concevoir l'architecture v3 de [Decathlon Outdoor](https://decathlon-outdoor.com) : monorepo Clean Architecture (UI Library + Storefront + Data Layer)
@@ -66,6 +66,7 @@ _Technos :_ Nuxt 4 / Nitro / SQLite / Drizzle ORM / Docker / OpenTofu
 **Homelab** — Infrastructure auto-hébergée EU-only & souveraineté numérique
 - Infrastructure as Code reproductible : provisioning multi-serveurs (Hetzner + OVH) via Ansible + OpenTofu
 - 15+ applications auto-hébergées (Nextcloud, Vaultwarden, Forgejo, Navidrome…) déployées via Cloudron
+- Accompagnement et formation à l'auto-hébergement et aux outils open-source
 
 _Technos :_ Ansible / OpenTofu / Docker / WireGuard / Headscale / Cloudron
 
