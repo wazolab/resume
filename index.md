@@ -1,4 +1,4 @@
-# Noé Viricel <location id="main-location">Grenoble, France</location>
+# Noé Viricel <location id="main-location">Paris, France</location>
 
 <span class="info">[![Mail](assets/envelope-regular.svg)](mailto:noe.viricel@wazo-lab.io) |
 [![ Téléphone](assets/phone-solid.svg)](tel:+33749373412) |
@@ -15,7 +15,7 @@
 _Technos:_ Nuxt 4 / TypeScript / Node / Python / Docker / Ansible
 
 ### Teritorio | <location>Bordeaux, France (Full-Remote)</location> <time>Jan 2024 - Avr 2026</time>
-**Fullstack Developer**
+**Frontend Developer**
 - Développement de [Cartoguide](https://www.teritorio.fr/solution/webapplication-cartoguide/) : web app cartographique (MapLibre GL, Pinia, SSR) avec filtres, clustering et intégration données OSM
 - Développement de [Clearance](https://www.teritorio.fr/solution/clearance/) : plateforme de contrôle qualité OSM
 - Maintenance et publication de librairies npm open-source : [plugin MapLibre cluster](https://www.npmjs.com/package/@teritorio/maplibre-gl-teritorio-cluster), [composant Vue d'historique OSM](https://www.npmjs.com/package/@teritorio/openstreetmap-logical-history-component)
@@ -54,6 +54,12 @@ Bac +3, Informatique & Science de l'Information
 
 ### Université Claude Bernard | <location>Lyon, France</location> <time>2013 - 2015</time>
 Bac +2, Informatique & Science de l'Information
+
+## Langues
+
+- **Français** — Natif
+- **Anglais** — Bilingue
+- **Thaï** — Notions
 
 ## Projets personnels
 
