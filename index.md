@@ -63,11 +63,12 @@ Bac +2, Informatique & Science de l'Information
 
 ## Projets personnels
 
-**Forgeron** — Plateforme MSP full-stack
-- Gestion clients/serveurs, exécution de playbooks Ansible avec logs en temps réel (SSE), credentials chiffrés AES-256-GCM
-- Provisioning d'infrastructure cloud (Hetzner, OVH) via OpenTofu : serveurs, DNS, stockage objet
+**Forgeron** — Plateforme de provisioning et gestion de serveurs _(en cours de développement)_
+- Provisioning multi-provider (Hetzner, OVH, Scaleway) via OpenTofu : serveurs, DNS, stockage objet
+- Exécution de playbooks Ansible avec streaming de logs en temps réel (SSE) et inventaire dynamique
+- Gestion des credentials chiffrés, génération automatique de clés SSH par client
 
-_Technos :_ Nuxt 4 / Nitro / SQLite / Drizzle ORM / Docker / OpenTofu
+_Technos :_ Nuxt 4 / Nitro / SQLite / Drizzle ORM / OpenTofu / Docker / Vitest / Playwright
 
 **Homelab** — Infrastructure auto-hébergée EU-only & souveraineté numérique
 - Infrastructure as Code reproductible : provisioning multi-serveurs (Hetzner + OVH) via Ansible + OpenTofu
