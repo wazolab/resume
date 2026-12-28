@@ -21,6 +21,14 @@ _Technos:_ Nuxt 4 / TypeScript / Node / Python / Docker / Ansible
 - Maintenance et publication de librairies npm open-source : [plugin MapLibre cluster](https://www.npmjs.com/package/@teritorio/maplibre-gl-teritorio-cluster), [composant Vue d'historique OSM](https://www.npmjs.com/package/@teritorio/openstreetmap-logical-history-component)
 
 _Technos:_ Nuxt 3/4 / TypeScript / MapLibre GL / Pinia / Docker / Vitest / Cypress
+### Beyond Sport | <location>Full-Remote</location> <time>Nov 2023 - Juil 2024</time>
+**Fullstack Developer (Freelance)**
+- Développement d'une API headless CMS (Strapi 4) pour une plateforme de gestion de clubs sportifs : clubs, joueurs, événements, partenaires, offres d'emploi
+- Développement d'une application mobile hybrid (iOS/Android/PWA) consommant l'API : feed, calendrier, annuaire, partenaires
+- Modélisation PostgreSQL multi-entités avec support multilingue (i18n) et authentification JWT
+
+_Technos:_ Strapi 4 / TypeScript / PostgreSQL / GraphQL / Vue 3 / Ionic / Capacitor / Docker
+
 ### Decathlon Outdoor | <location>Grenoble, France</location> <time>Avr 2022 - Mai 2023</time>
 **Lead Frontend Developer**
 - Concevoir l'architecture v3 de [Decathlon Outdoor](https://decathlon-outdoor.com) : monorepo Clean Architecture (UI Library + Storefront + Data Layer)
